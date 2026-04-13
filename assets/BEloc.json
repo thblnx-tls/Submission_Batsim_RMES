@@ -1,0 +1,14 @@
+{
+  "description": "BEloc",
+  "nb_res": 6,
+  "jobs": [
+    {"id": "J1", "res": 1, "subtime": 0, "walltime": 50, "profile": "50UT"},
+    {"id": "J2", "res": 1, "subtime": 0, "walltime": 50, "profile": "50UT"},
+    {"id": "J3", "res": 1, "subtime": 0, "walltime": 50, "profile": "50UT"},
+    {"id": "J4", "res": 2, "subtime": 1, "walltime": 10, "profile": "10UT"}
+  ],
+  "profiles": { 
+    "50UT": { "type": "delay", "delay": 50 }, 
+    "10UT": { "type": "delay", "delay": 10 } 
+  }
+}

@@ -1,0 +1,727 @@
+{
+  "nb_res": 256,
+  "jobs": [
+    {
+      "id": "1996010290",
+      "subtime": 0,
+      "walltime": 600,
+      "res": 16,
+      "profile": "delay_1"
+    },
+    {
+      "id": "1996010229",
+      "subtime": 1908380,
+      "walltime": 52800,
+      "res": 4,
+      "profile": "delay_1"
+    },
+    {
+      "id": "1996010289",
+      "subtime": 2083469,
+      "walltime": 2400,
+      "res": 16,
+      "profile": "delay_120"
+    },
+    {
+      "id": "19960101179",
+      "subtime": 2153756,
+      "walltime": 7200,
+      "res": 8,
+      "profile": "delay_5280"
+    },
+    {
+      "id": "199601010",
+      "subtime": 2158034,
+      "walltime": 28800,
+      "res": 80,
+      "profile": "delay_19620"
+    },
+    {
+      "id": "1996010160",
+      "subtime": 2343267,
+      "walltime": 53940,
+      "res": 1,
+      "profile": "delay_240"
+    },
+    {
+      "id": "19960101278",
+      "subtime": 2351740,
+      "walltime": 50400,
+      "res": 1,
+      "profile": "delay_2700"
+    },
+    {
+      "id": "19960101286",
+      "subtime": 2380006,
+      "walltime": 600,
+      "res": 80,
+      "profile": "delay_180"
+    },
+    {
+      "id": "19960101287",
+      "subtime": 2382179,
+      "walltime": 1800,
+      "res": 80,
+      "profile": "delay_360"
+    },
+    {
+      "id": "19960101288",
+      "subtime": 2382424,
+      "walltime": 600,
+      "res": 8,
+      "profile": "delay_180"
+    },
+    {
+      "id": "19960101289",
+      "subtime": 2383127,
+      "walltime": 1800,
+      "res": 80,
+      "profile": "delay_300"
+    },
+    {
+      "id": "19960101290",
+      "subtime": 2383771,
+      "walltime": 1800,
+      "res": 96,
+      "profile": "delay_300"
+    },
+    {
+      "id": "19960101291",
+      "subtime": 2385867,
+      "walltime": 1800,
+      "res": 16,
+      "profile": "delay_660"
+    },
+    {
+      "id": "19960101293",
+      "subtime": 2386844,
+      "walltime": 1200,
+      "res": 4,
+      "profile": "delay_660"
+    },
+    {
+      "id": "19960101292",
+      "subtime": 2386851,
+      "walltime": 1200,
+      "res": 8,
+      "profile": "delay_660"
+    },
+    {
+      "id": "19960101294",
+      "subtime": 2387894,
+      "walltime": 1200,
+      "res": 48,
+      "profile": "delay_840"
+    },
+    {
+      "id": "19960101295",
+      "subtime": 2387900,
+      "walltime": 1200,
+      "res": 64,
+      "profile": "delay_900"
+    },
+    {
+      "id": "19960101296",
+      "subtime": 2387991,
+      "walltime": 1200,
+      "res": 3,
+      "profile": "delay_600"
+    },
+    {
+      "id": "19960101378",
+      "subtime": 2389836,
+      "walltime": 21600,
+      "res": 1,
+      "profile": "delay_21600"
+    },
+    {
+      "id": "19960101379",
+      "subtime": 2390087,
+      "walltime": 18000,
+      "res": 1,
+      "profile": "delay_18000"
+    },
+    {
+      "id": "19960101306",
+      "subtime": 2391315,
+      "walltime": 7200,
+      "res": 17,
+      "profile": "delay_1320"
+    },
+    {
+      "id": "1996010225",
+      "subtime": 2391510,
+      "walltime": 53400,
+      "res": 8,
+      "profile": "delay_53340"
+    },
+    {
+      "id": "1996010172",
+      "subtime": 2391657,
+      "walltime": 53400,
+      "res": 9,
+      "profile": "delay_53340"
+    },
+    {
+      "id": "19960101307",
+      "subtime": 2391685,
+      "walltime": 7200,
+      "res": 17,
+      "profile": "delay_5700"
+    },
+    {
+      "id": "1996010173",
+      "subtime": 2391708,
+      "walltime": 53400,
+      "res": 9,
+      "profile": "delay_53280"
+    },
+    {
+      "id": "19960101380",
+      "subtime": 2392025,
+      "walltime": 21600,
+      "res": 1,
+      "profile": "delay_21540"
+    },
+    {
+      "id": "19960101192",
+      "subtime": 2393559,
+      "walltime": 540,
+      "res": 4,
+      "profile": "delay_1"
+    },
+    {
+      "id": "19960101310",
+      "subtime": 2394577,
+      "walltime": 7200,
+      "res": 17,
+      "profile": "delay_7140"
+    }
+  ],
+  "profiles": {
+    "delay_19620": {
+      "type": "delay",
+      "delay": 19620
+    },
+    "delay_120": {
+      "type": "delay",
+      "delay": 120
+    },
+    "delay_2940": {
+      "type": "delay",
+      "delay": 2940
+    },
+    "delay_19740": {
+      "type": "delay",
+      "delay": 19740
+    },
+    "delay_1": {
+      "type": "delay",
+      "delay": 1
+    },
+    "delay_180": {
+      "type": "delay",
+      "delay": 180
+    },
+    "delay_480": {
+      "type": "delay",
+      "delay": 480
+    },
+    "delay_4560": {
+      "type": "delay",
+      "delay": 4560
+    },
+    "delay_2700": {
+      "type": "delay",
+      "delay": 2700
+    },
+    "delay_3960": {
+      "type": "delay",
+      "delay": 3960
+    },
+    "delay_18960": {
+      "type": "delay",
+      "delay": 18960
+    },
+    "delay_52680": {
+      "type": "delay",
+      "delay": 52680
+    },
+    "delay_17640": {
+      "type": "delay",
+      "delay": 17640
+    },
+    "delay_22320": {
+      "type": "delay",
+      "delay": 22320
+    },
+    "delay_9600": {
+      "type": "delay",
+      "delay": 9600
+    },
+    "delay_1260": {
+      "type": "delay",
+      "delay": 1260
+    },
+    "delay_1920": {
+      "type": "delay",
+      "delay": 1920
+    },
+    "delay_43080": {
+      "type": "delay",
+      "delay": 43080
+    },
+    "delay_53340": {
+      "type": "delay",
+      "delay": 53340
+    },
+    "delay_8880": {
+      "type": "delay",
+      "delay": 8880
+    },
+    "delay_212340": {
+      "type": "delay",
+      "delay": 212340
+    },
+    "delay_52500": {
+      "type": "delay",
+      "delay": 52500
+    },
+    "delay_49800": {
+      "type": "delay",
+      "delay": 49800
+    },
+    "delay_4740": {
+      "type": "delay",
+      "delay": 4740
+    },
+    "delay_6180": {
+      "type": "delay",
+      "delay": 6180
+    },
+    "delay_4500": {
+      "type": "delay",
+      "delay": 4500
+    },
+    "delay_30480": {
+      "type": "delay",
+      "delay": 30480
+    },
+    "delay_1440": {
+      "type": "delay",
+      "delay": 1440
+    },
+    "delay_240": {
+      "type": "delay",
+      "delay": 240
+    },
+    "delay_1560": {
+      "type": "delay",
+      "delay": 1560
+    },
+    "delay_1740": {
+      "type": "delay",
+      "delay": 1740
+    },
+    "delay_60": {
+      "type": "delay",
+      "delay": 60
+    },
+    "delay_420": {
+      "type": "delay",
+      "delay": 420
+    },
+    "delay_960": {
+      "type": "delay",
+      "delay": 960
+    },
+    "delay_1800": {
+      "type": "delay",
+      "delay": 1800
+    },
+    "delay_59940": {
+      "type": "delay",
+      "delay": 59940
+    },
+    "delay_71940": {
+      "type": "delay",
+      "delay": 71940
+    },
+    "delay_1620": {
+      "type": "delay",
+      "delay": 1620
+    },
+    "delay_9840": {
+      "type": "delay",
+      "delay": 9840
+    },
+    "delay_360": {
+      "type": "delay",
+      "delay": 360
+    },
+    "delay_53280": {
+      "type": "delay",
+      "delay": 53280
+    },
+    "delay_18600": {
+      "type": "delay",
+      "delay": 18600
+    },
+    "delay_215340": {
+      "type": "delay",
+      "delay": 215340
+    },
+    "delay_32100": {
+      "type": "delay",
+      "delay": 32100
+    },
+    "delay_35340": {
+      "type": "delay",
+      "delay": 35340
+    },
+    "delay_40380": {
+      "type": "delay",
+      "delay": 40380
+    },
+    "delay_35820": {
+      "type": "delay",
+      "delay": 35820
+    },
+    "delay_1020": {
+      "type": "delay",
+      "delay": 1020
+    },
+    "delay_540": {
+      "type": "delay",
+      "delay": 540
+    },
+    "delay_2340": {
+      "type": "delay",
+      "delay": 2340
+    },
+    "delay_27000": {
+      "type": "delay",
+      "delay": 27000
+    },
+    "delay_47340": {
+      "type": "delay",
+      "delay": 47340
+    },
+    "delay_47400": {
+      "type": "delay",
+      "delay": 47400
+    },
+    "delay_7140": {
+      "type": "delay",
+      "delay": 7140
+    },
+    "delay_3120": {
+      "type": "delay",
+      "delay": 3120
+    },
+    "delay_4620": {
+      "type": "delay",
+      "delay": 4620
+    },
+    "delay_2640": {
+      "type": "delay",
+      "delay": 2640
+    },
+    "delay_3480": {
+      "type": "delay",
+      "delay": 3480
+    },
+    "delay_5280": {
+      "type": "delay",
+      "delay": 5280
+    },
+    "delay_4020": {
+      "type": "delay",
+      "delay": 4020
+    },
+    "delay_1500": {
+      "type": "delay",
+      "delay": 1500
+    },
+    "delay_7200": {
+      "type": "delay",
+      "delay": 7200
+    },
+    "delay_24180": {
+      "type": "delay",
+      "delay": 24180
+    },
+    "delay_7080": {
+      "type": "delay",
+      "delay": 7080
+    },
+    "delay_6900": {
+      "type": "delay",
+      "delay": 6900
+    },
+    "delay_3420": {
+      "type": "delay",
+      "delay": 3420
+    },
+    "delay_3600": {
+      "type": "delay",
+      "delay": 3600
+    },
+    "delay_600": {
+      "type": "delay",
+      "delay": 600
+    },
+    "delay_1680": {
+      "type": "delay",
+      "delay": 1680
+    },
+    "delay_9000": {
+      "type": "delay",
+      "delay": 9000
+    },
+    "delay_2040": {
+      "type": "delay",
+      "delay": 2040
+    },
+    "delay_14400": {
+      "type": "delay",
+      "delay": 14400
+    },
+    "delay_2220": {
+      "type": "delay",
+      "delay": 2220
+    },
+    "delay_43140": {
+      "type": "delay",
+      "delay": 43140
+    },
+    "delay_13080": {
+      "type": "delay",
+      "delay": 13080
+    },
+    "delay_8220": {
+      "type": "delay",
+      "delay": 8220
+    },
+    "delay_6840": {
+      "type": "delay",
+      "delay": 6840
+    },
+    "delay_16860": {
+      "type": "delay",
+      "delay": 16860
+    },
+    "delay_28800": {
+      "type": "delay",
+      "delay": 28800
+    },
+    "delay_9420": {
+      "type": "delay",
+      "delay": 9420
+    },
+    "delay_8940": {
+      "type": "delay",
+      "delay": 8940
+    },
+    "delay_25740": {
+      "type": "delay",
+      "delay": 25740
+    },
+    "delay_26340": {
+      "type": "delay",
+      "delay": 26340
+    },
+    "delay_6060": {
+      "type": "delay",
+      "delay": 6060
+    },
+    "delay_4440": {
+      "type": "delay",
+      "delay": 4440
+    },
+    "delay_300": {
+      "type": "delay",
+      "delay": 300
+    },
+    "delay_660": {
+      "type": "delay",
+      "delay": 660
+    },
+    "delay_840": {
+      "type": "delay",
+      "delay": 840
+    },
+    "delay_900": {
+      "type": "delay",
+      "delay": 900
+    },
+    "delay_35940": {
+      "type": "delay",
+      "delay": 35940
+    },
+    "delay_35880": {
+      "type": "delay",
+      "delay": 35880
+    },
+    "delay_14520": {
+      "type": "delay",
+      "delay": 14520
+    },
+    "delay_1320": {
+      "type": "delay",
+      "delay": 1320
+    },
+    "delay_5700": {
+      "type": "delay",
+      "delay": 5700
+    },
+    "delay_6780": {
+      "type": "delay",
+      "delay": 6780
+    },
+    "delay_6600": {
+      "type": "delay",
+      "delay": 6600
+    },
+    "delay_6720": {
+      "type": "delay",
+      "delay": 6720
+    },
+    "delay_5760": {
+      "type": "delay",
+      "delay": 5760
+    },
+    "delay_47880": {
+      "type": "delay",
+      "delay": 47880
+    },
+    "delay_40500": {
+      "type": "delay",
+      "delay": 40500
+    },
+    "delay_13680": {
+      "type": "delay",
+      "delay": 13680
+    },
+    "delay_13620": {
+      "type": "delay",
+      "delay": 13620
+    },
+    "delay_11520": {
+      "type": "delay",
+      "delay": 11520
+    },
+    "delay_8700": {
+      "type": "delay",
+      "delay": 8700
+    },
+    "delay_23460": {
+      "type": "delay",
+      "delay": 23460
+    },
+    "delay_10620": {
+      "type": "delay",
+      "delay": 10620
+    },
+    "delay_23760": {
+      "type": "delay",
+      "delay": 23760
+    },
+    "delay_13380": {
+      "type": "delay",
+      "delay": 13380
+    },
+    "delay_13740": {
+      "type": "delay",
+      "delay": 13740
+    },
+    "delay_4980": {
+      "type": "delay",
+      "delay": 4980
+    },
+    "delay_10740": {
+      "type": "delay",
+      "delay": 10740
+    },
+    "delay_5400": {
+      "type": "delay",
+      "delay": 5400
+    },
+    "delay_9480": {
+      "type": "delay",
+      "delay": 9480
+    },
+    "delay_5040": {
+      "type": "delay",
+      "delay": 5040
+    },
+    "delay_41940": {
+      "type": "delay",
+      "delay": 41940
+    },
+    "delay_13800": {
+      "type": "delay",
+      "delay": 13800
+    },
+    "delay_78660": {
+      "type": "delay",
+      "delay": 78660
+    },
+    "delay_89880": {
+      "type": "delay",
+      "delay": 89880
+    },
+    "delay_21600": {
+      "type": "delay",
+      "delay": 21600
+    },
+    "delay_18000": {
+      "type": "delay",
+      "delay": 18000
+    },
+    "delay_21540": {
+      "type": "delay",
+      "delay": 21540
+    },
+    "delay_2100": {
+      "type": "delay",
+      "delay": 2100
+    },
+    "delay_53940": {
+      "type": "delay",
+      "delay": 53940
+    },
+    "delay_29940": {
+      "type": "delay",
+      "delay": 29940
+    },
+    "delay_54000": {
+      "type": "delay",
+      "delay": 54000
+    },
+    "delay_11880": {
+      "type": "delay",
+      "delay": 11880
+    },
+    "delay_36000": {
+      "type": "delay",
+      "delay": 36000
+    },
+    "delay_23940": {
+      "type": "delay",
+      "delay": 23940
+    },
+    "delay_25140": {
+      "type": "delay",
+      "delay": 25140
+    },
+    "delay_11940": {
+      "type": "delay",
+      "delay": 11940
+    },
+    "delay_5160": {
+      "type": "delay",
+      "delay": 5160
+    }
+  }
+}

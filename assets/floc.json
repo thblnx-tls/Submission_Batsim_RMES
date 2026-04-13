@@ -1,0 +1,15 @@
+{
+  "description": "Floc",
+  "nb_res": 8,
+  "jobs": [
+    { "id": "J1", "res": 1, "subtime": 0, "walltime": 10, "profile": "10UT"},
+    { "id": "J2", "res": 1, "subtime": 0, "walltime": 5, "profile": "5UT"},
+    { "id": "J3", "res": 1, "subtime": 0, "walltime": 5, "profile": "5UT"},
+    { "id": "J4", "res": 1, "subtime": 0, "walltime": 10, "profile": "10UT"},
+    { "id": "J5", "res": 2, "subtime": 3, "walltime": 10, "profile": "10UT"}
+],
+  "profiles": { 
+    "5UT": { "type": "delay", "delay": 5 }, 
+    "10UT": { "type": "delay", "delay": 10 } 
+  }
+}

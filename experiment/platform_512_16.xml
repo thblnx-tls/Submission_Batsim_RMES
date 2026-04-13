@@ -1,0 +1,143 @@
+<?xml version='1.0'?>
+<!DOCTYPE platform SYSTEM "https://simgrid.org/simgrid.dtd">
+<platform version="4.1">
+  <zone id="main_zone" routing="Full">
+    <cluster id="c0" prefix="c0_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c1" prefix="c1_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c2" prefix="c2_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c3" prefix="c3_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c4" prefix="c4_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c5" prefix="c5_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c6" prefix="c6_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c7" prefix="c7_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c8" prefix="c8_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c9" prefix="c9_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c10" prefix="c10_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c11" prefix="c11_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c12" prefix="c12_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c13" prefix="c13_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c14" prefix="c14_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c15" prefix="c15_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c16" prefix="c16_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c17" prefix="c17_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c18" prefix="c18_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c19" prefix="c19_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c20" prefix="c20_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c21" prefix="c21_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c22" prefix="c22_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c23" prefix="c23_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c24" prefix="c24_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c25" prefix="c25_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c26" prefix="c26_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c27" prefix="c27_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c28" prefix="c28_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c29" prefix="c29_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c30" prefix="c30_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+    <cluster id="c31" prefix="c31_" suffix="" radical="0-15" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us" />
+
+    
+    <cluster id="M" prefix="m" suffix="" radical="0-0" speed="1Gf" bw="1GBps" lat="5us" bb_bw="3GBps" bb_lat="3us">
+      <prop id="role" value="master" />
+    </cluster>
+
+    <link id="backbone" bandwidth="5GBps" latency="2us" />
+
+    
+    <zoneRoute src="c0" dst="M" gw_src="c0_c0_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c1" dst="M" gw_src="c1_c1_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c2" dst="M" gw_src="c2_c2_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c3" dst="M" gw_src="c3_c3_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c4" dst="M" gw_src="c4_c4_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c5" dst="M" gw_src="c5_c5_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c6" dst="M" gw_src="c6_c6_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c7" dst="M" gw_src="c7_c7_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c8" dst="M" gw_src="c8_c8_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c9" dst="M" gw_src="c9_c9_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c10" dst="M" gw_src="c10_c10_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c11" dst="M" gw_src="c11_c11_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c12" dst="M" gw_src="c12_c12_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c13" dst="M" gw_src="c13_c13_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c14" dst="M" gw_src="c14_c14_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c15" dst="M" gw_src="c15_c15_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c16" dst="M" gw_src="c16_c16_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c17" dst="M" gw_src="c17_c17_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c18" dst="M" gw_src="c18_c18_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c19" dst="M" gw_src="c19_c19_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c20" dst="M" gw_src="c20_c20_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c21" dst="M" gw_src="c21_c21_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c22" dst="M" gw_src="c22_c22_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c23" dst="M" gw_src="c23_c23_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c24" dst="M" gw_src="c24_c24_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c25" dst="M" gw_src="c25_c25_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c26" dst="M" gw_src="c26_c26_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c27" dst="M" gw_src="c27_c27_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c28" dst="M" gw_src="c28_c28_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c29" dst="M" gw_src="c29_c29_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c30" dst="M" gw_src="c30_c30_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+    <zoneRoute src="c31" dst="M" gw_src="c31_c31_router" gw_dst="mM_router">
+      <link_ctn id="backbone" />
+    </zoneRoute>
+  </zone>
+</platform>

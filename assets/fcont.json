@@ -1,0 +1,24 @@
+{
+  "description": "Fcont",
+  "nb_res": 6,
+  "jobs": [
+    { "id": "J1", "res": 1, "subtime": 0, "walltime": 3, "profile": "3UT" },
+    { "id": "J2", "res": 1, "subtime": 0, "walltime": 8, "profile": "8UT" },
+    { "id": "J3", "res": 1, "subtime": 0, "walltime": 3, "profile": "3UT" },
+    { "id": "J4", "res": 1, "subtime": 0, "walltime": 6, "profile": "6UT" },
+    { "id": "J5", "res": 1, "subtime": 0, "walltime": 3, "profile": "3UT" },
+    { "id": "J6", "res": 1, "subtime": 0, "walltime": 3, "profile": "3UT" },
+    { "id": "J7", "res": 3, "subtime": 1, "walltime": 20, "profile": "20UT" },
+    { "id": "J8", "res": 2, "subtime": 3, "walltime": 2, "profile": "2UT" },
+    { "id": "J9", "res": 2, "subtime": 3, "walltime": 5, "profile": "5UT" },
+    { "id": "J10", "res": 1, "subtime": 3, "walltime": 2, "profile": "2UT" }
+  ],
+  "profiles": {
+    "20UT": { "type": "delay", "delay": 20 },
+    "8UT":  { "type": "delay", "delay": 8  },
+    "6UT":  { "type": "delay", "delay": 6  },
+    "5UT":  { "type": "delay", "delay": 5  },
+    "3UT":  { "type": "delay", "delay": 3  },
+    "2UT":  { "type": "delay", "delay": 2  }
+  }
+}

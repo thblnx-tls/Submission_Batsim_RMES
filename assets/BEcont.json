@@ -1,0 +1,21 @@
+{
+  "description": "BEcont",
+  "nb_res": 4,
+  "jobs": [
+    { "id": "J1", "res": 1, "subtime": 0, "walltime": 5, "profile": "5UT" },
+    { "id": "J2", "res": 1, "subtime": 0, "walltime": 50, "profile": "50UT" },
+    { "id": "J3", "res": 1, "subtime": 0, "walltime": 3, "profile": "3UT" },
+    { "id": "J4", "res": 1, "subtime": 0, "walltime": 3, "profile": "3UT" },
+    { "id": "J5", "res": 4, "subtime": 1, "walltime": 20, "profile": "20UT" },
+    { "id": "J6", "res": 2, "subtime": 5, "walltime": 10, "profile": "10UT" },
+    { "id": "J7", "res": 1, "subtime": 5, "walltime": 8, "profile": "8UT" }
+  ],
+  "profiles": {
+    "50UT": { "type": "delay", "delay": 50 },
+    "20UT": { "type": "delay", "delay": 20 },
+    "10UT": { "type": "delay", "delay": 10 },
+    "8UT":  { "type": "delay", "delay": 8  },
+    "5UT":  { "type": "delay", "delay": 5  },
+    "3UT":  { "type": "delay", "delay": 3  }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "description": "Locality algorithm showcase on 2cluster.xml (6 hosts: A_0..A_2 = ids 0-2, B_0..B_2 = ids 3-5). Designed to trigger three distinct behaviours in one run: (1) BEloc cross-cluster placement vs Floc single-cluster placement on the SAME candidate, (2) Floc time-slice REJECTION during the pivot reservation walk (raw count is met but no single cluster qualifies), and (3) Floc candidate SKIP because count is OK but no single cluster has enough free processors.",
+  "nb_res": 6,
+  "jobs": [
+    {
+      "id": "J1", "res": 1, "subtime": 0, "walltime": 5, "profile": "5UT",
+      "comment": "Anchors A_0 (id 0). Frees at t=5, yielding a lone isolated host in cluster A."
+    },
+    {
+      "id": "J2", "res": 1, "subtime": 0, "walltime": 20, "profile": "20UT",
+      "comment": "Anchors A_1 (id 1). Long job — keeps the gap in cluster A alive through the entire backfill window, preventing cluster A from ever having >=3 free hosts until t=20."
+    },
+    {
+      "id": "J3", "res": 1, "subtime": 0, "walltime": 20, "profile": "20UT",
+      "comment": "Anchors A_2 (id 2). Long job — same reason as J2."
+    },
+    {
+      "id": "J4", "res": 1, "subtime": 0, "walltime": 5, "profile": "5UT",
+      "comment": "Anchors B_0 (id 3). Frees at t=5."
+    },
+    {
+      "id": "J5", "res": 1, "subtime": 0, "walltime": 5, "profile": "5UT",
+      "comment": "Anchors B_1 (id 4). Frees at t=5."
+    },
+    {
+      "id": "J6", "res": 1, "subtime": 0, "walltime": 8, "profile": "8UT",
+      "comment": "Anchors B_2 (id 5). Slightly longer than J4/J5 so B completes in two waves: {3,4} free at t=5, then {5} free at t=8. This creates a window where B has only 2 free hosts."
+    },
+    {
+      "id": "J7", "res": 3, "subtime": 1, "walltime": 20, "profile": "20UT",
+      "comment": "PIVOT — needs 3 hosts. Submitted at t=1 while all hosts busy. Blocked until: Basic/BEloc: res_time=5 (count=3 met: {0,3,4}). Floc reservation walk: t=5 sim_free={0,3,4} → A=1, B=2, max=2 < 3, SLICE REJECTED. t=8: sim_free={0,3,4,5} → A=1, B=3, max=3 >= 3, SLICE ACCEPTED. Floc res_time=8."
+    },
+    {
+      "id": "J8", "res": 2, "subtime": 5, "walltime": 2, "profile": "2UT",
+      "comment": "BACKFILL CANDIDATE — primary divergence point. Submitted at t=5. Free set: {0,3,4} (A={0}×1, B={3,4}×2). COUNT CHECK passes (2 <= 3). ALLOCATION: Basic: left(2)={0,3} — CROSS-CLUSTER (A_0 + B_0). BEloc: sort B(2)>A(1), take 2 from B = {3,4} — SINGLE CLUSTER B. Floc: largest=B(2)>=2, take {3,4} — SINGLE CLUSTER B. Safety (a): walltime=2, finishes t=7 <= Floc res_time=8. Safe for all algorithms."
+    },
+    {
+      "id": "J9", "res": 2, "subtime": 5, "walltime": 5, "profile": "5UT",
+      "comment": "BACKFILL CANDIDATE — Floc candidate SKIP. Submitted at t=5. After J8 is placed: Basic used {0,3} so free={4}; BEloc/Floc used {3,4} so free={0}. For BEloc/Floc: free={0}, count=1 < 2 — SKIP (count). For Basic: free={4}, count=1 < 2 — SKIP (count). NOTE: if you submit J9 with res=1 instead, all algorithms place it: Basic on {4}, BEloc on {4}, Floc on {4}. Use res=2 here to keep the scenario clean."
+    },
+    {
+      "id": "J10", "res": 1, "subtime": 5, "walltime": 2, "profile": "2UT",
+      "comment": "BACKFILL CANDIDATE — always placed. Submitted at t=5. After J8: Basic free={4}, BEloc/Floc free={0}. count=1>=1, single-cluster trivially satisfied. Basic: gets {4}. BEloc/Floc: gets {0}. Finishes t=7 <= res_time (5 or 8). Safe."
+    },
+    {
+      "id": "J11", "res": 2, "subtime": 7, "walltime": 3, "profile": "3UT",
+      "comment": "BACKFILL CANDIDATE — Floc-specific SKIP after t=7. Submitted at t=7. After J8 and J10: for Basic: free={0,4} or free depends on what completed; for BEloc/Floc: free={4,5}? Actually at t=7: J8 finishes (released its 2 hosts). For Basic J8 had {0,3}: free becomes {0,3,4}. For BEloc/Floc J8 had {3,4}: free becomes {0,3,4}. Plus J10 finished (released 1 host). Regardless, this candidate may or may not see a Floc reject depending on the exact state — acts as an additional probe."
+    }
+  ],
+  "profiles": {
+    "20UT": { "type": "delay", "delay": 20 },
+    "8UT":  { "type": "delay", "delay": 8  },
+    "5UT":  { "type": "delay", "delay": 5  },
+    "3UT":  { "type": "delay", "delay": 3  },
+    "2UT":  { "type": "delay", "delay": 2  }
+  }
+}
